@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MR CHEF | Navidad</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        @keyframes entradaPagina {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        body { animation: entradaPagina 0.6s ease-out; }
+
+        .nieve { position: fixed; inset: 0; pointer-events: none; z-index: 50; overflow: hidden; }
+        @keyframes caerNieve {
+            0% { transform: translateY(-10vh); opacity: 0; }
+            15% { opacity: 0.75; }
+            85% { opacity: 0.75; }
+            100% { transform: translateY(105vh); opacity: 0; }
+        }
+        .copo { position: absolute; top: -10vh; color: #ffffff; user-select: none; animation: caerNieve linear infinite; }
+        .c1  { left: 6%;  font-size: 0.85rem; animation-duration: 11s; animation-delay: 0s; }
+        .c2  { left: 15%; font-size: 1.15rem; animation-duration: 14s; animation-delay: -3s; }
+        .c3  { left: 24%; font-size: 0.75rem; animation-duration: 10s; animation-delay: -6s; }
+        .c4  { left: 33%; font-size: 1.05rem; animation-duration: 13s; animation-delay: -2s; }
+        .c5  { left: 42%; font-size: 0.8rem;  animation-duration: 12s; animation-delay: -8s; }
+        .c6  { left: 51%; font-size: 1.2rem;  animation-duration: 15s; animation-delay: -5s; }
+        .c7  { left: 60%; font-size: 0.9rem;  animation-duration: 11.5s; animation-delay: -9s; }
+        .c8  { left: 69%; font-size: 0.75rem; animation-duration: 13.5s; animation-delay: -4s; }
+        .c9  { left: 78%; font-size: 1.1rem;  animation-duration: 12.5s; animation-delay: -7s; }
+        .c10 { left: 87%; font-size: 0.85rem; animation-duration: 14.5s; animation-delay: -1s; }
+        .c11 { left: 94%; font-size: 1rem;    animation-duration: 10.5s; animation-delay: -6.5s; }
+        .c12 { left: 20%; font-size: 0.9rem;  animation-duration: 16s; animation-delay: -10s; }
+    </style>
+</head>
+<body class="d-flex flex-column min-vh-100 bg-dark text-white">
+
+<!-- COPOS DE NIEVE -->
+<div class="nieve" aria-hidden="true">
+    <span class="copo c1">❄</span>
+    <span class="copo c2">•</span>
+    <span class="copo c3">❄</span>
+    <span class="copo c4">•</span>
+    <span class="copo c5">❄</span>
+    <span class="copo c6">•</span>
+    <span class="copo c7">❄</span>
+    <span class="copo c8">•</span>
+    <span class="copo c9">❄</span>
+    <span class="copo c10">•</span>
+    <span class="copo c11">❄</span>
+    <span class="copo c12">•</span>
+</div>
+
+<!-- MISMA BARRA DE NAVEGACIÓN -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top py-3">
+    <div class="container-fluid px-4">
+        <a class="navbar-brand fw-bold fs-3" href="index.html">MR CHEF</a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto align-items-center">
+                <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="carta.html">Carta</a></li>
+                <li class="nav-item"><a class="nav-link active" href="navidad.html">Navidad</a></li>
+                <li class="nav-item"><a class="nav-link" href="Galeria.html">Galería</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ENCABEZADO CON APARTADO PARA TU IMAGEN DE FONDO -->
+<header class="position-relative d-flex align-items-center text-center text-white overflow-hidden py-5 border-bottom border-secondary">
+    <!-- ==========================================================
+         PON AQUÍ TU IMAGEN DE FONDO (cambia img/TU-IMAGEN-AQUI.jpg)
+         ========================================================== -->
+    <img src="img/Cenas.jpg"
+         alt="Fondo de Navidad"
+         class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover">
+    <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-75"></div>
+
+    <div class="container position-relative z-1 py-3">
+        <h1 class="display-4 fw-bold">Celebra la Navidad en MR CHEF</h1>
+        <p class="lead text-light opacity-75 mx-auto" style="max-width: 650px;">
+            Dos noches únicas, dos propuestas gastronómicas diseñadas a la brasa para despedir el año con elegancia.
+        </p>
+    </div>
+</header>
+
+<!-- MENÚS DE NOCHEBUENA Y NOCHEVIEJA -->
+<section class="container my-5">
+    <div class="row g-4">
+
+        <!-- MENÚ 1: NOCHEBUENA -->
+        <div class="col-lg-6">
+            <div class="card h-100 bg-dark text-white border border-secondary shadow-sm">
+                <div class="card-body p-4 p-md-5 text-center d-flex flex-column">
+                    <span class="badge text-bg-light text-dark mx-auto mb-3 px-3 py-2">
+                        24 de Diciembre · 21:00h
+                    </span>
+                    <h2 class="fw-bold text-white mb-1">Menú Nochebuena</h2>
+                    <p class="text-secondary small mb-4">Tradición, brasa y producto de temporada</p>
+
+                    <hr class="border-secondary">
+
+                    <h6 class="text-uppercase fw-bold text-light small mt-2">Para Empezar</h6>
+                    <p class="mb-1 text-light">Croquetas cremosas de jamón ibérico de bellota</p>
+                    <p class="mb-3 text-light">Carpaccio de presa ibérica ahumada con lascas de parmesano</p>
+
+                    <hr class="border-secondary">
+
+                    <h6 class="text-uppercase fw-bold text-light small mt-2">Plato Principal (A elegir)</h6>
+                    <p class="mb-2 small text-light">
+                        <strong>Burger Edición Navidad:</strong> 220g de buey madurado, foie fresco a la plancha, cebolla caramelizada al oporto y pan brioche.
+                    </p>
+                    <p class="mb-3 small text-light">
+                        <strong>Lingote de Costilla de Ternera:</strong> Cocinada 12 horas a baja temperatura con glaseado de miel y romero.
+                    </p>
+
+                    <hr class="border-secondary">
+
+                    <h6 class="text-uppercase fw-bold text-light small mt-2">Postre Navideño</h6>
+                    <p class="mb-4 text-light">Tarta cremosa de queso con crema de turrón de Jijona y tierra de galleta</p>
+
+                    <div class="mt-auto">
+                        <div class="bg-black bg-opacity-50 border border-secondary rounded p-3 mb-4">
+                            <small class="text-secondary">Incluye 2 bebidas a elegir (Vino D.O., Cerveza artesanal o refresco) y copa de cava.</small>
+                        </div>
+
+                        <h3 class="fw-bold text-white mb-3">49,90 € <small class="fs-6 text-secondary fw-normal">/ persona</small></h3>
+                        <a href="Reservas.html" class="btn btn-outline-light w-100 py-2">Reservar Nochebuena</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MENÚ 2: NOCHEVIEJA -->
+        <div class="col-lg-6">
+            <div class="card h-100 bg-light text-dark border border-secondary shadow-sm">
+                <div class="card-body p-4 p-md-5 text-center d-flex flex-column">
+                    <span class="badge text-bg-dark text-white mx-auto mb-3 px-3 py-2">
+                        31 de Diciembre · 21:30h
+                    </span>
+                    <h2 class="fw-bold text-dark mb-1">Gran Gala Nochevieja</h2>
+                    <p class="text-muted small mb-4">Cena de etiqueta y celebración de Fin de Año</p>
+
+                    <hr class="border-secondary-subtle">
+
+                    <h6 class="text-uppercase fw-bold text-dark small mt-2">Cóctel y Entrantes</h6>
+                    <p class="mb-1">Copa de bienvenida de Champagne francés</p>
+                    <p class="mb-1">Tartar de atún rojo con aguacate y toque cítrico</p>
+                    <p class="mb-3">Brioche tostado con steak tartar de solomillo y yema curada</p>
+
+                    <hr class="border-secondary-subtle">
+
+                    <h6 class="text-uppercase fw-bold text-dark small mt-2">Plato Principal de Gala</h6>
+                    <p class="mb-2 small">
+                        <strong>La Gold Burger Wagyu:</strong> 250g de Wagyu japonés a la brasa, queso trufado, panceta ibérica crujiente y lámina de oro comestible.
+                    </p>
+                    <p class="mb-3 small">
+                        <strong>Entrecot de Vaca Vieja (350g):</strong> Madurado 45 días, trinchado a la brasa con patatas confitadas.
+                    </p>
+
+                    <hr class="border-secondary-subtle">
+
+                    <h6 class="text-uppercase fw-bold text-dark small mt-2">Postre y Fin de Año</h6>
+                    <p class="mb-4">Coulant de chocolate belga 70% con helado de vainilla de Madagascar</p>
+
+                    <div class="mt-auto">
+                        <div class="bg-white border border-secondary-subtle rounded p-3 mb-4">
+                            <small class="text-muted">Bodega libre durante la cena, Uvas de la Suerte, Bolsa de Cotillón y Brindis.</small>
+                        </div>
+
+                        <h3 class="fw-bold text-dark mb-3">79,90 € <small class="fs-6 text-muted fw-normal">/ persona</small></h3>
+                        <a href="Reservas.html" class="btn btn-dark w-100 py-2">Reservar Nochevieja</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- MISMO FOOTER QUE TU INICIO -->
+<footer class="bg-dark text-white pt-5 pb-4 mt-auto">
+    <div class="container">
+        <div class="row text-center text-md-start">
+            <div class="col-md-4 mb-4">
+                <h5 class="fw-bold text-uppercase mb-3">MR CHEF</h5>
+                <p class="small text-secondary">
+                    Alta cocina contemporánea y productos de temporada en el corazón de la ciudad. Una experiencia gastronómica única.
+                </p>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <h6 class="text-uppercase fw-bold mb-3">Contacto y Horario</h6>
+                <p class="small text-secondary mb-1">Calle Gran Vía, 45, Madrid</p>
+                <p class="small text-secondary mb-1">Tel: +34 910 000 000</p>
+                <p class="small text-secondary">Mar - Dom: 13:30 - 16:00 | 20:30 - 23:30</p>
+            </div>
+        </div>
+
+        <hr class="border-secondary my-3">
+        
+        <div class="row align-items-center">
+            <div class="col-md-6 text-center text-md-start">
+                <p class="small text-secondary mb-0">© 2026 <strong>MR CHEF</strong>. Todos los derechos reservados.</p>
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+                <p class="small text-secondary mb-0">Diseñado por Juan mateo</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

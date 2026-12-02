@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MR CHEF | Alta Cocina Contemporánea</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        .hero {
+            background: linear-gradient(rgba(18, 18, 18, 0.65), rgba(18, 18, 18, 0.8)),
+                        url('https://unsplash.com') center/cover no-repeat;
+            height: 92vh;
+            color: rgb(255, 255, 255);
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top py-3">
+    <!-- container-fluid pega todo a los bordes izquierdo y derecho -->
+    <div class="container-fluid px-4">
+        <a class="navbar-brand fw-bold fs-3 gold-text" href="#">MR CHEF</a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <!-- ms-auto empuja todo el bloque hacia la derecha -->
+            <ul class="navbar-nav ms-auto align-items-center">
+                <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="Carta.html">Carta</a></li>
+                <li class="nav-item"><a class="nav-link" href="Galeria.html">Galería</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+    <header class="hero position-relative d-flex align-items-center text-center overflow-hidden">
+
+    <!-- 1. Imagen fuera del container y con ruta corregida -->
+    <img src="img/Principal01.jpg" 
+         alt="Fondo restaurante" 
+         class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover">
+
+    <!-- 2. Capa oscura -->
+    <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-75"></div>
+
+    <!-- 3. Container con position-relative y z-1 para quedar delante -->
+    <div class="container position-relative z-1">
+        <h1 class="display-2 fw-bold mb-4">El arte del fuego y el sabor</h1>
+        <p class="lead fs-5 mb-5 mx-auto" style="max-width: 650px;">Cocina de autor elaborada con productos de temporada y técnicas de alta gastronomía en el corazón de la ciudad.</p>
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+            <a href="Reservas.html" class="btn btn-outline-light btn-lg px-5 py-3">Hacer Reserva</a>
+            <a href="Navidad.html" class="btn btn-outline-light btn-lg px-5 py-3">Eventos Navideños</a>
+        </div>
+    </div>
+
+</header>
+
+
+    <section class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="row text-center g-4">
+                <div class="col-md-4">
+                    <i class="bi bi-award fs-1 gold-text mb-3"></i>
+                    <h4 class="fw-bold">Producto de Origen</h4>
+                    <p class="text-muted">Seleccionamos cortes nobles y preparamos nuestras piezas cada mañana, desde smash hasta gourmet.</p>
+                </div>
+                <div class="col-md-4">
+                    <i class="bi bi-fire fs-1 gold-text mb-3"></i>
+                    <h4 class="fw-bold">Planca y Brasa viva</h4>
+                    <p class="text-muted">Cocinamos cada pedido al momento para lograr el sellado perfecto, el punto exactos y las salsas recien hechas.</p>
+                </div>
+                <div class="col-md-4">
+                    <i class="bi bi-cup-straw fs-1 gold-text mb-3"></i>
+                    <h4 class="fw-bold">Bodega Selecta</h4>
+                    <p class="text-muted">Mas de 20 variedades de cerveza internacional servida a temperatura optima</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<footer class="bg-dark text-white pt-5 pb-4 mt-auto">
+    <div class="container">
+        <div class="row text-center text-md-start">
+            
+            <!-- Columna 1: Marca y descripción -->
+            <div class="col-md-4 mb-4">
+                <h5 class="fw-bold text-uppercase gold-text mb-3">MR CHEF</h5>
+                <p class="small text-secondary">
+                    Alta cocina contemporánea y productos de temporada en el corazón de la ciudad. Una experiencia gastronómica única.
+                </p>
+            </div>
+
+            <!-- Columna 2: Horario y Dirección -->
+            <div class="col-md-4 mb-4">
+                <h6 class="text-uppercase fw-bold mb-3">Contacto y Horario</h6>
+                <p class="small text-secondary mb-1">Calle Gran Vía, 45, Madrid</p>
+                <p class="small text-secondary mb-1">Tel: +34 910 000 000</p>
+                <p class="small text-secondary">Mar - Dom: 13:00 - 16:30 | 20:00 - 00:30</p>
+            </div>
+        </div>
+
+        <!-- Línea divisoria y créditos finales -->
+        <hr class="border-secondary my-3">
+        
+        <div class="row align-items-center">
+            <div class="col-md-6 text-center text-md-start">
+                <p class="small text-secondary mb-0">© 2026 <strong>MR CHEF</strong>. Todos los derechos reservados.</p>
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+                <p class="small text-secondary mb-0">Diseñado por Juan mateo</p>
+            </div>
+</footer>
+    
+</body>
+</html>
